@@ -1,0 +1,112 @@
+{
+  "best": {
+    "all sensors": "Logistic Regression",
+    "no light sensor": "Logistic Regression"
+  },
+  "results": [
+    {
+      "features": "all sensors",
+      "model": "Logistic Regression",
+      "test_1_accuracy": 0.9786,
+      "test_1_f1": 0.9714,
+      "test_1_precision": 0.9472,
+      "test_1_recall": 0.9969,
+      "test_2_accuracy": 0.9912,
+      "test_2_f1": 0.9793,
+      "test_2_precision": 0.9667,
+      "test_2_recall": 0.9922,
+      "mean_f1": 0.9754
+    },
+    {
+      "features": "all sensors",
+      "model": "KNN",
+      "test_1_accuracy": 0.964,
+      "test_1_f1": 0.9509,
+      "test_1_precision": 0.9451,
+      "test_1_recall": 0.9568,
+      "test_2_accuracy": 0.9221,
+      "test_2_f1": 0.8242,
+      "test_2_precision": 0.7833,
+      "test_2_recall": 0.8697,
+      "mean_f1": 0.8876
+    },
+    {
+      "features": "all sensors",
+      "model": "Decision Tree",
+      "test_1_accuracy": 0.8927,
+      "test_1_f1": 0.8371,
+      "test_1_precision": 0.9375,
+      "test_1_recall": 0.7562,
+      "test_2_accuracy": 0.9364,
+      "test_2_f1": 0.8436,
+      "test_2_precision": 0.8731,
+      "test_2_recall": 0.816,
+      "mean_f1": 0.8404
+    },
+    {
+      "features": "all sensors",
+      "model": "Random Forest",
+      "test_1_accuracy": 0.9617,
+      "test_1_f1": 0.9476,
+      "test_1_precision": 0.9457,
+      "test_1_recall": 0.9496,
+      "test_2_accuracy": 0.9834,
+      "test_2_f1": 0.9602,
+      "test_2_precision": 0.9668,
+      "test_2_recall": 0.9536,
+      "mean_f1": 0.9539
+    },
+    {
+      "features": "no light sensor",
+      "model": "Logistic Regression",
+      "test_1_accuracy": 0.9118,
+      "test_1_f1": 0.8719,
+      "test_1_precision": 0.927,
+      "test_1_recall": 0.823,
+      "test_2_accuracy": 0.8686,
+      "test_2_f1": 0.7163,
+      "test_2_precision": 0.6557,
+      "test_2_recall": 0.7892,
+      "mean_f1": 0.7941
+    },
+    {
+      "features": "no light sensor",
+      "model": "KNN",
+      "test_1_accuracy": 0.9111,
+      "test_1_f1": 0.8708,
+      "test_1_precision": 0.9258,
+      "test_1_recall": 0.822,
+      "test_2_accuracy": 0.8584,
+      "test_2_f1": 0.7119,
+      "test_2_precision": 0.6217,
+      "test_2_recall": 0.8326,
+      "mean_f1": 0.7914
+    },
+    {
+      "features": "no light sensor",
+      "model": "Decision Tree",
+      "test_1_accuracy": 0.9565,
+      "test_1_f1": 0.9403,
+      "test_1_precision": 0.9412,
+      "test_1_recall": 0.9393,
+      "test_2_accuracy": 0.715,
+      "test_2_f1": 0.5271,
+      "test_2_precision": 0.4046,
+      "test_2_recall": 0.756,
+      "mean_f1": 0.7337
+    },
+    {
+      "features": "no light sensor",
+      "model": "Random Forest",
+      "test_1_accuracy": 0.9317,
+      "test_1_f1": 0.9022,
+      "test_1_precision": 0.9448,
+      "test_1_recall": 0.8632,
+      "test_2_accuracy": 0.8466,
+      "test_2_f1": 0.6661,
+      "test_2_precision": 0.6137,
+      "test_2_recall": 0.7282,
+      "mean_f1": 0.7841
+    }
+  ]
+}
